@@ -1,0 +1,707 @@
+{
+  "trains": [
+    {
+      "number": "KK-101",
+      "train": "Nusantara Ekspres",
+      "departure": "08:00",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 160, "fare": 150000},
+        {"station": "YK", "minute": 380, "fare": 340000},
+        {"station": "SLO", "minute": 430, "fare": 370000},
+        {"station": "SGU", "minute": 660, "fare": 480000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.45,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-102",
+      "train": "Nusantara Ekspres",
+      "departure": "09:10",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SLO", "minute": 230, "fare": 110000},
+        {"station": "YK", "minute": 280, "fare": 140000},
+        {"station": "CN", "minute": 500, "fare": 330000},
+        {"station": "GMR", "minute": 660, "fare": 480000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-111",
+      "train": "Embun Pagi",
+      "departure": "05:40",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 160, "fare": 150000},
+        {"station": "YK", "minute": 380, "fare": 340000},
+        {"station": "SLO", "minute": 430, "fare": 370000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.3,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.35,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-112",
+      "train": "Embun Pagi",
+      "departure": "06:15",
+      "stops": [
+        {"station": "SLO", "minute": 0, "fare": 0},
+        {"station": "YK", "minute": 50, "fare": 30000},
+        {"station": "CN", "minute": 270, "fare": 220000},
+        {"station": "GMR", "minute": 430, "fare": 370000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.35,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.4,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-121",
+      "train": "Lintas Kencana",
+      "departure": "13:20",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 170, "fare": 140000},
+        {"station": "YK", "minute": 400, "fare": 320000},
+        {"station": "SLO", "minute": 455, "fare": 350000},
+        {"station": "ML", "minute": 790, "fare": 500000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.4,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]},
+            {"name": "PAN-2", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-122",
+      "train": "Lintas Kencana",
+      "departure": "14:05",
+      "stops": [
+        {"station": "ML", "minute": 0, "fare": 0},
+        {"station": "SLO", "minute": 335, "fare": 150000},
+        {"station": "YK", "minute": 390, "fare": 180000},
+        {"station": "CN", "minute": 620, "fare": 360000},
+        {"station": "GMR", "minute": 790, "fare": 500000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.45,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]},
+            {"name": "PAN-2", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-131",
+      "train": "Bulan Malam",
+      "departure": "20:45",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 170, "fare": 140000},
+        {"station": "YK", "minute": 400, "fare": 320000},
+        {"station": "SLO", "minute": 455, "fare": 350000},
+        {"station": "ML", "minute": 790, "fare": 500000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.0, "occupancy": 1.0,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.65,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.6, "occupancy": 0.7,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-132",
+      "train": "Bulan Malam",
+      "departure": "19:30",
+      "stops": [
+        {"station": "ML", "minute": 0, "fare": 0},
+        {"station": "SLO", "minute": 335, "fare": 150000},
+        {"station": "YK", "minute": 390, "fare": 180000},
+        {"station": "CN", "minute": 620, "fare": 360000},
+        {"station": "GMR", "minute": 790, "fare": 500000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.0, "occupancy": 1.0,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.6, "occupancy": 0.7,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-201",
+      "train": "Angin Utara",
+      "departure": "07:15",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 165, "fare": 150000},
+        {"station": "SMT", "minute": 330, "fare": 280000},
+        {"station": "SGU", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.45,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-202",
+      "train": "Angin Utara",
+      "departure": "08:30",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SMT", "minute": 220, "fare": 150000},
+        {"station": "CN", "minute": 385, "fare": 280000},
+        {"station": "GMR", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.45,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.4,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-211",
+      "train": "Samudra Jawa",
+      "departure": "16:50",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 165, "fare": 150000},
+        {"station": "SMT", "minute": 330, "fare": 280000},
+        {"station": "SGU", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-212",
+      "train": "Samudra Jawa",
+      "departure": "15:25",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SMT", "minute": 220, "fare": 150000},
+        {"station": "CN", "minute": 385, "fare": 280000},
+        {"station": "GMR", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-221",
+      "train": "Rona Senja",
+      "departure": "21:30",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "CN", "minute": 165, "fare": 150000},
+        {"station": "SMT", "minute": 330, "fare": 280000},
+        {"station": "SGU", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.5,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.58, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-4", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-222",
+      "train": "Rona Senja",
+      "departure": "20:10",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SMT", "minute": 220, "fare": 150000},
+        {"station": "CN", "minute": 385, "fare": 280000},
+        {"station": "GMR", "minute": 550, "fare": 430000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.5,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.58, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-4", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-301",
+      "train": "Kabut Priangan",
+      "departure": "06:30",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "BD", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.45,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.35,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-302",
+      "train": "Kabut Priangan",
+      "departure": "10:15",
+      "stops": [
+        {"station": "BD", "minute": 0, "fare": 0},
+        {"station": "GMR", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.45,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.35,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-303",
+      "train": "Kabut Priangan",
+      "departure": "12:40",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "BD", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.3,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-304",
+      "train": "Kabut Priangan",
+      "departure": "16:20",
+      "stops": [
+        {"station": "BD", "minute": 0, "fare": 0},
+        {"station": "GMR", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.5,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-305",
+      "train": "Kabut Priangan",
+      "departure": "18:45",
+      "stops": [
+        {"station": "GMR", "minute": 0, "fare": 0},
+        {"station": "BD", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Panorama", "fareRate": 2.1, "occupancy": 0.6,
+          "coaches": [
+            {"name": "PAN-1", "rows": 9, "layout": ["A", "_", "B", "C"], "booked": [], "missing": ["1A"]}
+          ]
+        },
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-306",
+      "train": "Kabut Priangan",
+      "departure": "20:00",
+      "stops": [
+        {"station": "BD", "minute": 0, "fare": 0},
+        {"station": "GMR", "minute": 175, "fare": 160000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.45,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-401",
+      "train": "Cakrawala",
+      "departure": "07:50",
+      "stops": [
+        {"station": "BD", "minute": 0, "fare": 0},
+        {"station": "YK", "minute": 400, "fare": 260000},
+        {"station": "SLO", "minute": 455, "fare": 290000},
+        {"station": "SGU", "minute": 700, "fare": 410000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.4,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-402",
+      "train": "Cakrawala",
+      "departure": "08:20",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SLO", "minute": 245, "fare": 120000},
+        {"station": "YK", "minute": 300, "fare": 150000},
+        {"station": "BD", "minute": 700, "fare": 410000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.4,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Bisnis", "fareRate": 1.0, "occupancy": 0.4,
+          "coaches": [
+            {"name": "BIS-1", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]},
+            {"name": "BIS-2", "rows": 16, "layout": ["A", "B", "_", "C", "D"], "booked": [], "missing": ["1A", "1B"]}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-411",
+      "train": "Cakrawala Malam",
+      "departure": "19:05",
+      "stops": [
+        {"station": "BD", "minute": 0, "fare": 0},
+        {"station": "YK", "minute": 400, "fare": 260000},
+        {"station": "SLO", "minute": 455, "fare": 290000},
+        {"station": "SGU", "minute": 700, "fare": 410000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.6,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.65,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    },
+    {
+      "number": "KK-412",
+      "train": "Cakrawala Malam",
+      "departure": "18:10",
+      "stops": [
+        {"station": "SGU", "minute": 0, "fare": 0},
+        {"station": "SLO", "minute": 245, "fare": 120000},
+        {"station": "YK", "minute": 300, "fare": 150000},
+        {"station": "BD", "minute": 700, "fare": 410000}
+      ],
+      "classes": [
+        {
+          "class": "Eksekutif", "fareRate": 1.3, "occupancy": 0.55,
+          "coaches": [
+            {"name": "EKS-1", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": ["1A", "1B", "4C", "7D"]},
+            {"name": "EKS-2", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []},
+            {"name": "EKS-3", "rows": 13, "layout": ["A", "B", "_", "C", "D"], "booked": []}
+          ]
+        },
+        {
+          "class": "Ekonomi", "fareRate": 0.65, "occupancy": 0.65,
+          "coaches": [
+            {"name": "EKO-1", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-2", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]},
+            {"name": "EKO-3", "rows": 16, "layout": ["A", "B", "C", "_", "D", "E"], "booked": [], "missing": ["16D", "16E"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

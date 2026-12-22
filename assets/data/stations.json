@@ -1,0 +1,12 @@
+{
+  "stations": [
+    {"code": "GMR", "name": "Gambir", "city": "Jakarta"},
+    {"code": "BD", "name": "Bandung", "city": "Bandung"},
+    {"code": "CN", "name": "Cirebon", "city": "Cirebon"},
+    {"code": "SMT", "name": "Semarang Tawang", "city": "Semarang"},
+    {"code": "YK", "name": "Yogyakarta", "city": "Yogyakarta"},
+    {"code": "SLO", "name": "Solo Balapan", "city": "Surakarta"},
+    {"code": "SGU", "name": "Surabaya Gubeng", "city": "Surabaya"},
+    {"code": "ML", "name": "Malang", "city": "Malang"}
+  ]
+}
