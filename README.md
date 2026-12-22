@@ -11,9 +11,22 @@ an interactive coach map, "pay", and keep a boarding pass that flips over.
 <!-- Demo GIF: save it as docs/demo.gif, then replace this comment with
      ![Booking a seat in Kereta Kita](docs/demo.gif) -->
 
-| Search | Seat map | Boarding pass | Dark mode |
+## Screenshots
+
+| Search | Results | Filter | Seat map |
 | --- | --- | --- | --- |
-| ![Search form](docs/screenshots/search.png) | ![Seat map with two chosen seats](docs/screenshots/seats.png) | ![Boarding pass](docs/screenshots/ticket.png) | ![Seat map of another class in dark mode](docs/screenshots/seats-dark.png) |
+| ![Search form with stations, date and passengers](docs/screenshots/search.png) | ![List of trains with times, class and price](docs/screenshots/results.png) | ![Filter sheet for class, departure time and price](docs/screenshots/filter.png) | ![Seat map with two chosen seats](docs/screenshots/seats.png) |
+
+| Summary | Simulated payment | Boarding pass | Flipped, with dummy QR |
+| --- | --- | --- | --- |
+| ![Trip, passengers and total price](docs/screenshots/summary.png) | ![Payment screen with a notice that it is a simulation](docs/screenshots/payment.png) | ![Front of the boarding pass](docs/screenshots/ticket.png) | ![Back of the boarding pass with a dummy QR code](docs/screenshots/ticket-qr.png) |
+
+Dark mode, including a class with another seat layout and a seat lost to
+someone else while paying:
+
+| Search | Another layout | Seat just taken | My tickets |
+| --- | --- | --- | --- |
+| ![Search form in dark mode](docs/screenshots/search-dark.png) | ![Seat map with one seat on the left and two on the right](docs/screenshots/seats-dark.png) | ![Message that the chosen seat was taken, with a button to choose another](docs/screenshots/seat-taken-dark.png) | ![List of saved tickets](docs/screenshots/tickets-dark.png) |
 
 The interface is in Indonesian.
 
